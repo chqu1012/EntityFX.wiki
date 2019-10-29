@@ -35,16 +35,24 @@ public class ContactFilteredTableView extends BorderPane{
 Add this control to MetroPage
 ```
 PageContainer{
-	
-	Page PreferencePage{
-		control: de.dc.entity.lang.templates.core.PreferencePage
-	}
-
-	Page CalendarPage{
-		control: de.dc.fx.entity.contact.control.CalendarPage
-	}
-	
+...	
 	Page ContactFilteredTabePage{
 		control: de.dc.fx.entity.contact.control.ContactFilteredTableView
 	}
+...
+}
+```
+
+Referenced this page into SpringMetro dsl
+```
+packagePath de.dc.fx.entity.contact
+
+SpringMetro Contact{
+	title: "My Application"
+	subtitle: "Small description for this application"
+	theme: Flat  
+	navigations: Contact, ContactHistory, EventLog, PreferencePage, MetroContactLogin, MetroPersonPage, CalendarPage,
+		MetroDarkContactTable, ContactFilteredTabePage
+}
+
 ```
